@@ -1,4 +1,4 @@
-In higher level languages, you're used to declaring your own variables on a single line and passing them to functions `like(this, and, this)` and storing function return values `like = this()`. Assembly doesn't have functions or variables like this. It's all an elaborate ruse. Given some tools, you have to problem-solve until you can simulate variables and functions.
+In higher level languages, you're used to declaring your own variables on a single line and passing them to functions `like(this, and, this)` and storing return values `like = this()`. Assembly doesn't have functions or variables like this. It's all an elaborate ruse. Given some tools, you have to problem-solve until you can simulate variables and functions.
 
 ### Storing values
 
