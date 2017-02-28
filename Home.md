@@ -1,6 +1,8 @@
 #Table of contents
 
 - [[Getting started|Getting started]]
+- [[Simple functions|Simple Functions]]
+- [[Loops|Loops]]
 
 # For now
 
